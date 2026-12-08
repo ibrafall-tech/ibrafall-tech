@@ -18,7 +18,8 @@ Ingénieur réseaux et systèmes basé à Dakar. Ce profil rassemble les laborat
 - [routage-ospf](https://github.com/ibrafall-tech/routage-ospf) · [vrrp-glbp-redondance](https://github.com/ibrafall-tech/vrrp-glbp-redondance) · [acl-dmz-packet-tracer](https://github.com/ibrafall-tech/acl-dmz-packet-tracer)
 
 **Audit**
-- [ateliers-securite-licence-srt](https://github.com/ibrafall-tech/ateliers-securite-licence-srt) : Nmap, OpenVAS, Nessus et corrections
+- [ateliers-securite-licence-srt](https://github.com/ibrafall-tech/ateliers-securite-licence-srt) : ateliers de sécurité de la Licence (ESP) : Nmap, OpenVAS, Nessus et corrections
+- [pentest-metasploitable](https://github.com/ibrafall-tech/pentest-metasploitable) : test d'intrusion en boîte noire, projet de Master (ESP)
 
 Windows Server · Active Directory · PowerShell · Linux · Cisco · Asterisk · Wazuh · Snort · Suricata · osquery · Docker · Python
 
