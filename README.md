@@ -12,7 +12,6 @@ J'administre et je sécurise des infrastructures : annuaire Active Directory, se
 - [wazuh-siem-lab](https://github.com/ibrafall-tech/wazuh-siem-lab) : SIEM Wazuh, FIM, SCA, Sysmon, analyse d'incident
 - [osquery-endpoint-lab](https://github.com/ibrafall-tech/osquery-endpoint-lab) : investigation d'un poste Windows en SQL
 - [snort3-ids-lab](https://github.com/ibrafall-tech/snort3-ids-lab) · [suricata-ids-lab](https://github.com/ibrafall-tech/suricata-ids-lab) : IDS réseau
-- [printwatch](https://github.com/ibrafall-tech/printwatch) : supervision SNMP des imprimantes réseau
 
 **Réseaux et téléphonie**
 - [toip-asterisk-aws](https://github.com/ibrafall-tech/toip-asterisk-aws) : IPBX Asterisk sur AWS
@@ -20,7 +19,6 @@ J'administre et je sécurise des infrastructures : annuaire Active Directory, se
 
 **Audit**
 - [ateliers-securite-licence-srt](https://github.com/ibrafall-tech/ateliers-securite-licence-srt) : Nmap, OpenVAS, Nessus et corrections
-- [NextIT](https://github.com/ibrafall-tech/NextIT) : inventaire physique du parc à côté de GLPI
 
 Windows Server · Active Directory · PowerShell · Linux · Cisco · Asterisk · Wazuh · Snort · Suricata · osquery · Docker · Python
 
