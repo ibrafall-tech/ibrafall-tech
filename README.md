@@ -2,7 +2,7 @@
 
 Dakar, Sénégal · Master 2 Systèmes, Réseaux et Télécommunications (ESP, 2026) · formation Cybersécurité (Orange Digital Center / Sonatel Academy)
 
-J'administre et je sécurise des infrastructures : annuaire Active Directory, serveurs Windows et Linux, réseaux Cisco, téléphonie IP, puis supervision et détection (SIEM, IDS). Chaque dépôt ci-dessous est un laboratoire que j'ai monté moi-même, documenté avec des captures et ce que j'en ai appris.
+Ingénieur réseaux et systèmes basé à Dakar. Ce profil rassemble les laboratoires que j'ai montés et documentés : chaque dépôt présente les configurations, des captures et les enseignements que j'en ai tirés.
 
 **Systèmes et annuaire**
 - [windows-server-active-directory-lab](https://github.com/ibrafall-tech/windows-server-active-directory-lab) : domaine AD sous Windows Server 2022, GPO, partages NTFS, Kerberos, audit
