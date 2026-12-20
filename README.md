@@ -8,6 +8,9 @@ Ingénieur réseaux et systèmes basé à Dakar. Ce profil rassemble les laborat
 - [windows-server-active-directory-lab](https://github.com/ibrafall-tech/windows-server-active-directory-lab) : domaine AD sous Windows Server 2022, GPO, partages NTFS, Kerberos, audit
 - [services-reseaux-ldap-kerberos-radius](https://github.com/ibrafall-tech/services-reseaux-ldap-kerberos-radius) : LDAP, Kerberos et FreeRADIUS sous Linux
 
+**Identités et accès**
+- [pam-least-privilege-lab](https://github.com/ibrafall-tech/pam-least-privilege-lab) : accès à privilèges avec Teleport et HashiCorp Vault, 30 tests capturés (projet de groupe)
+
 **Supervision et détection**
 - [wazuh-siem-lab](https://github.com/ibrafall-tech/wazuh-siem-lab) : SIEM Wazuh, FIM, SCA, Sysmon, analyse d'incident
 - [osquery-endpoint-lab](https://github.com/ibrafall-tech/osquery-endpoint-lab) : investigation d'un poste Windows en SQL
@@ -21,6 +24,6 @@ Ingénieur réseaux et systèmes basé à Dakar. Ce profil rassemble les laborat
 - [ateliers-securite-licence-srt](https://github.com/ibrafall-tech/ateliers-securite-licence-srt) : ateliers de sécurité de la Licence (ESP) : Nmap, OpenVAS, Nessus et corrections
 - [pentest-metasploitable](https://github.com/ibrafall-tech/pentest-metasploitable) : test d'intrusion en boîte noire, projet de Master (ESP)
 
-Windows Server · Active Directory · PowerShell · Linux · Cisco · Asterisk · Wazuh · Snort · Suricata · osquery · Docker · Python
+Windows Server · Active Directory · PowerShell · Linux · Cisco · Asterisk · Wazuh · Snort · Suricata · osquery · Teleport · Vault · Docker · Python
 
 [Portfolio](https://ibrahima-fall-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ibrahimafall-srt)
