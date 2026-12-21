@@ -2,7 +2,7 @@
 
 Dakar, Sénégal · Master 2 Systèmes, Réseaux et Télécommunications (ESP, 2026) · formation Cybersécurité (Orange Digital Center / Sonatel Academy)
 
-Ingénieur réseaux et systèmes basé à Dakar. Ce profil rassemble les laboratoires que j'ai montés et documentés : chaque dépôt présente les configurations, des captures et les enseignements que j'en ai tirés.
+Ici, les labs que j'ai montés en systèmes, réseaux et sécurité, avec pour chacun les configurations, les captures et ce que j'en ai retenu.
 
 **Systèmes et annuaire**
 - [windows-server-active-directory-lab](https://github.com/ibrafall-tech/windows-server-active-directory-lab) : domaine AD sous Windows Server 2022, GPO, partages NTFS, Kerberos, audit
